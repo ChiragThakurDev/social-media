@@ -3,7 +3,7 @@ import mongoose from "mongoose";
 
 const MONGODB_URI =
   process.env.MONGODB_URI ||
-  "mongodb+srv://chiragthakur2103:1234@cluster0.2ojpdrp.mongodb.net/?appName=Cluster0";
+
 
 let isConnected = false;
 
